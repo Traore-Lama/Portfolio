@@ -61,9 +61,9 @@ a { color: inherit; }
   z-index: 1000;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 14px max(24px, calc((100% - 1072px) / 2));
+  justify-content: center;
+  gap: 48px;
+  padding: 18px 24px;
   background: rgba(19, 22, 41, 0.82);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -73,7 +73,7 @@ a { color: inherit; }
 .nav-logo {
   font-family: var(--titre);
   font-weight: 800;
-  font-size: 20px;
+  font-size: 30px;
   text-decoration: none;
   color: var(--ambre);
   letter-spacing: -0.02em;
@@ -81,16 +81,16 @@ a { color: inherit; }
 
 .nav-liens {
   display: flex;
-  gap: 6px;
+  gap: 10px;
 }
 
 .button {
   text-decoration: none;
   color: var(--texte-doux);
-  padding: 8px 14px;
-  border-radius: 8px;
+  padding: 10px 18px;
+  border-radius: 10px;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 19px;
   transition: color 0.2s, background 0.2s;
 }
 
@@ -617,7 +617,7 @@ footer {
   #barreNav { padding: 10px 16px; gap: 8px; }
   .nav-logo { display: none; }
   .nav-liens { width: 100%; justify-content: space-between; gap: 0; }
-  .button { padding: 8px 10px; font-size: 14px; }
+  .button { padding: 8px 10px; font-size: 16px; }
 
   .section { padding: 90px 18px 50px; }
   .hero-section { padding-top: 100px; }
