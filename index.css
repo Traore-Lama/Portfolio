@@ -654,3 +654,30 @@ footer {
   color: #aaa;
   font-weight: 600;
 }
+
+/* Logo sur les cartes projet */
+.projet-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+  margin-top: 16px;
+}
+.projet-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+/* Tant que le fichier du logo n'est pas ajouté */
+.projet-logo--vide {
+  border: 1.5px dashed rgba(255, 0, 0, 0.3);
+  border-radius: 50%;
+  background: #fafafa;
+}
+.projet-logo--vide img { display: none; }
+.projet-logo--vide::after {
+  content: "Logo";
+  color: #aaa;
+  font-weight: 600;
+}
