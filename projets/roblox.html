@@ -14,63 +14,38 @@
 
 <main class="section projet-page">
   <div class="section-header">
-    <span class="projet-label">Projet perso · en cours</span>
     <h2><span>Roblox</span></h2>
   </div>
 
-  <section class="projet-bloc">
-    <h3>Contexte</h3>
-    <p>Jeu en cours de développement sur Roblox Studio, programmé en Luau.</p>
-  </section>
-
-  <section class="projet-bloc">
-    <h3>Ce que j'ai fait</h3>
-    <ul>
-        <li>Fonctionnalité 1 : à compléter</li>
-        <li>Fonctionnalité 2 : à compléter</li>
-        <li>Fonctionnalité 3 : à compléter</li>
-    </ul>
-  </section>
-
-  <section class="projet-bloc">
-    <h3>Outils</h3>
-    <div class="skills-tags">
-        <span class="tag">Roblox Studio</span>
-        <span class="tag">Luau</span>
-    </div>
-  </section>
-
-  <section class="projet-bloc">
-    <h3>Captures d'écran</h3>
-    <!-- Mets les images dans le dossier projets/images/ -->
-    <div class="captures-grid">
-      <!-- CAPTURE À AJOUTER : remplace ce bloc par
-           <figure class="capture"><img src="images/roblox-1.png" alt="..."><figcaption>...</figcaption></figure> -->
-      <figure class="capture capture--vide">
-        <div class="capture-place">Capture 1</div>
-        <figcaption>Légende courte</figcaption>
-      </figure>
-      <!-- CAPTURE À AJOUTER : remplace ce bloc par
-           <figure class="capture"><img src="images/roblox-2.png" alt="..."><figcaption>...</figcaption></figure> -->
-      <figure class="capture capture--vide">
-        <div class="capture-place">Capture 2</div>
-        <figcaption>Légende courte</figcaption>
-      </figure>
-      <!-- CAPTURE À AJOUTER : remplace ce bloc par
-           <figure class="capture"><img src="images/roblox-3.png" alt="..."><figcaption>...</figcaption></figure> -->
-      <figure class="capture capture--vide">
-        <div class="capture-place">Capture 3</div>
-        <figcaption>Légende courte</figcaption>
-      </figure>
-      <!-- CAPTURE À AJOUTER : remplace ce bloc par
-           <figure class="capture"><img src="images/roblox-4.png" alt="..."><figcaption>...</figcaption></figure> -->
-      <figure class="capture capture--vide">
-        <div class="capture-place">Capture 4</div>
-        <figcaption>Légende courte</figcaption>
-      </figure>
-    </div>
-  </section>
+  <!-- Captures : mets les images dans projets/images/ avec les noms
+       roblox-1.png, roblox-2.png, ... Ajoute ou retire des blocs <figure> si besoin. -->
+  <div class="collage">
+    <figure class="collage-item">
+      <img src="images/roblox-1.png" alt="Capture 1" onerror="this.parentNode.classList.add('collage-item--vide')">
+    </figure>
+    <figure class="collage-item">
+      <img src="images/roblox-2.png" alt="Capture 2" onerror="this.parentNode.classList.add('collage-item--vide')">
+    </figure>
+    <figure class="collage-item">
+      <img src="images/roblox-3.png" alt="Capture 3" onerror="this.parentNode.classList.add('collage-item--vide')">
+    </figure>
+    <figure class="collage-item">
+      <img src="images/roblox-4.png" alt="Capture 4" onerror="this.parentNode.classList.add('collage-item--vide')">
+    </figure>
+    <figure class="collage-item">
+      <img src="images/roblox-5.png" alt="Capture 5" onerror="this.parentNode.classList.add('collage-item--vide')">
+    </figure>
+    <figure class="collage-item">
+      <img src="images/roblox-6.png" alt="Capture 6" onerror="this.parentNode.classList.add('collage-item--vide')">
+    </figure>
+  </div>
 </main>
+
+<!-- Zoom sur une image -->
+<div class="lightbox" id="lightbox" hidden>
+  <img alt="">
+</div>
+<script src="collage.js"></script>
 
 </body>
 </html>
