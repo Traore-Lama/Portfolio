@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Traore Lama — Développeur Fullstack</title>
+  <title>Traore Lama — Étudiant développeur web</title>
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
@@ -13,9 +13,8 @@
 ═══════════════════════════════════════════ -->
 <nav id="barreNav">
   <a class="button" href="#accueil">Accueil</a>
-  <a class="button" href="#profil">Profil</a>
   <a class="button" href="#parcours">Parcours</a>
-  <a class="button" href="#certifications">Certifications</a>
+  <a class="button" href="#projets">Projets</a>
   <a class="button" href="#contact">Contact</a>
 </nav>
 
@@ -29,13 +28,13 @@
     <div class="profile-text">
       <h1>
         TRAORE Lama<br>
-        <span>Développeur Fullstack</span>
+        <span>Étudiant développeur web</span>
       </h1>
 
       <p>
-        Passionné par la conception d'architectures web robustes et scalables.
-        Expert en écosystèmes PHP et JavaScript,
-        je transforme des besoins complexes en solutions numériques performantes.
+        Étudiant passionné par le développement web, j'apprends à créer
+        des sites et des applications avec PHP et Java.
+        J'aime comprendre comment les choses fonctionnent et progresser à chaque projet.
       </p>
 
       <div class="hero-btns">
@@ -81,43 +80,16 @@
         </div>
       </div>
 
-    </div>
-  </div>
-</section>
+      <div class="skills-col">
+        <div class="skills-title">
+          <span>🎮</span> Game Dev
+        </div>
+        <div class="skills-tags">
+          <span class="tag">Roblox Studio</span>
+          <span class="tag">Luau</span>
+        </div>
+      </div>
 
-<!-- ═══════════════════════════════════════════
-     SECTION 2 : PROFIL
-═══════════════════════════════════════════ -->
-<section id="profil" class="section">
-  <div class="section-header">
-    <h2>Mon <span>Profil</span></h2>
-    <p>Étudiant en BTS SIO SLAM, passionné par le développement web et logiciel.</p>
-  </div>
-
-  <div class="section-content">
-    <p>
-      Actuellement en deuxieme année de BTS SIO option SLAM à l'ORT Daniel Mayer (Montreuil),
-      je recherche un stage de 6 semaines du 4 janvier au 5 fevrier 2026 pour approfondir
-      mes compétences et participer à des projets concrets au sein d'une équipe de développement.
-    </p>
-
-    <div class="info-grid">
-      <div class="info-item">
-        <span class="info-label">📍 Localisation</span>
-        <span class="info-value">Montreuil, Île-de-France</span>
-      </div>
-      <div class="info-item">
-        <span class="info-label">🎓 Formation</span>
-        <span class="info-value">BTS SIO — Option SLAM</span>
-      </div>
-      <div class="info-item">
-        <span class="info-label">🌐 Langues</span>
-        <span class="info-value">Français · Anglais (B2)</span>
-      </div>
-      <div class="info-item">
-        <span class="info-label">🎯 Objectif</span>
-        <span class="info-value">Stage · Alternance</span>
-      </div>
     </div>
   </div>
 </section>
@@ -128,7 +100,6 @@
 <section id="parcours" class="section">
   <div class="section-header">
     <h2>Mon <span>Parcours</span></h2>
-    <p>Formations, expériences et projets qui ont construit mon profil.</p>
   </div>
 
   <div class="timeline">
@@ -173,38 +144,39 @@
         </ul>
       </div>
     </div>
-
-    <div class="timeline-item">
-      <div class="timeline-date">Projets académiques</div>
-      <div class="timeline-content">
-        <h3>Application Web de Gestion</h3>
-        <p>Application complète avec système d'authentification et appels API.</p>
-        <p class="timeline-tags">PHP · MySQL · java</p>
-      </div>
-    </div>
   </div>
 </section>
 
 <!-- ═══════════════════════════════════════════
-     SECTION 4 : CERTIFICATIONS
+     SECTION 4 : PROJETS
 ═══════════════════════════════════════════ -->
-<section id="certifications" class="section">
+<section id="projets" class="section">
   <div class="section-header">
-    <h2>Mes <span>Certifications</span></h2>
-    <p>Formations complémentaires et certifications obtenues.</p>
+    <h2>Mes <span>Projets</span></h2>
   </div>
 
-  <div class="certif-grid">
-    <div class="certif-card">
-      <div class="certif-icon">📜</div>
-      <h3>Certification à venir</h3>
-      <p>Cette section sera complétée prochainement.</p>
+  <div class="projet-grid">
+    <a class="projet-card" href="projets/ets-lefevre.html">
+      <h3>ETS Lefevre</h3>
+      <!-- Logo : mets le fichier projets/images/logo-ets-lefevre.png -->
+      <div class="projet-logo">
+        <img src="projets/images/logo-ets-lefevre.png" alt="Logo ETS Lefevre" onerror="this.parentNode.classList.add('projet-logo--vide')">
+      </div>
+    </a>
+
+    <div class="projet-card projet-card--soon">
+      <h3>Stage à venir</h3>
+      <!-- Logo de l'entreprise à ajouter quand le stage sera trouvé -->
+      <div class="projet-logo projet-logo--vide"></div>
     </div>
-    <div class="certif-card">
-      <div class="certif-icon">📜</div>
-      <h3>Certification à venir</h3>
-      <p>Cette section sera complétée prochainement.</p>
-    </div>
+
+    <a class="projet-card" href="projets/roblox.html">
+      <h3>Roblox</h3>
+      <!-- Logo : mets le fichier projets/images/logo-roblox.png -->
+      <div class="projet-logo">
+        <img src="projets/images/logo-roblox.png" alt="Logo Roblox" onerror="this.parentNode.classList.add('projet-logo--vide')">
+      </div>
+    </a>
   </div>
 </section>
 
@@ -214,7 +186,6 @@
 <section id="contact" class="section">
   <div class="section-header">
     <h2>Me <span>Contacter</span></h2>
-    <p>Disponible pour une alternance ou un stage.</p>
   </div>
 
   <div class="contact-context">
