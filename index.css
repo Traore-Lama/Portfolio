@@ -72,7 +72,7 @@ a { color: inherit; }
 
 .nav-liens {
   display: flex;
-  gap: 10px;
+  gap: 48px;
 }
 
 .button {
