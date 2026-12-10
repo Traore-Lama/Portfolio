@@ -70,15 +70,6 @@ a { color: inherit; }
   border-bottom: 1px solid var(--ligne);
 }
 
-.nav-logo {
-  font-family: var(--titre);
-  font-weight: 800;
-  font-size: 30px;
-  text-decoration: none;
-  color: var(--ambre);
-  letter-spacing: -0.02em;
-}
-
 .nav-liens {
   display: flex;
   gap: 10px;
@@ -615,7 +606,6 @@ footer {
   body { font-size: 16px; }
 
   #barreNav { padding: 10px 16px; gap: 8px; }
-  .nav-logo { display: none; }
   .nav-liens { width: 100%; justify-content: space-between; gap: 0; }
   .button { padding: 8px 10px; font-size: 16px; }
 
