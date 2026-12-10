@@ -188,13 +188,13 @@ body {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
 }
 
 .skills-col:not(:last-child) {
   border-right: 1px solid rgba(255, 0, 0, 0.2);
-  padding-right: 40px;
-  margin-right: 40px;
+  padding-right: 28px;
+  margin-right: 28px;
 }
 
 .skills-title {
